@@ -1,0 +1,64 @@
+{
+    "training": {
+        "populationSize": 30,
+        "mutationRate": 0.25,
+        "mutationStrength": 0.6,
+        "eliteRatio": 0.15,
+        "crossoverRate": 0.3,
+        "maxRunTime": 30.0,
+        "stuckTimeout": 6.0
+    },
+
+    "reset": {
+        "method": "reverse",
+        "chatCommand": "/resetcar",
+        "keybind": 0,
+        "waitTime": 2.0
+    },
+
+    "capture": {
+        "width": 320,
+        "height": 180,
+        "tickRateMs": 33,
+        "numSensors": 9,
+        "rayLength": 100,
+        "edgeThreshold": 30
+    },
+
+    "keybinds": {
+        "toggle_ai_key": "F7",
+        "record_key": "F9",
+        "aggro_up_key": "F10",
+        "aggro_down_key": "F11",
+        "emergency_stop_key": "F12"
+    },
+
+    "ai": {
+        "aggressiveness": 0.75,
+        "racingLineAdherence": 0.9,
+        "collisionCaution": 0.6,
+        "maxSpeedFraction": 0.95,
+        "lookAheadNodes": 5,
+        "enableTractionControl": true,
+        "enableStabilityControl": true,
+        "enableCollisionAvoidance": false
+    },
+
+    "reward": {
+        "speed_reward_base": 10.0,
+        "speed_gain_bonus": 5.0,
+        "corner_speed_bonus": 15.0,
+        "grip_loss_penalty": -20.0,
+        "slip_penalty_rate": -8.0,
+        "off_track_penalty": -30.0,
+        "max_multiplier": 3.0
+    },
+
+    "overlay": {
+        "enabled": true,
+        "position_x": 20,
+        "position_y": 60,
+        "width": 350,
+        "height": 280
+    }
+}
